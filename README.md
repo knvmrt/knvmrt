@@ -16,11 +16,11 @@ _**I am a developer and technology enthusiast with a passion for software develo
 
 # ![🌐 Socials:](https://readme-typing-svg.herokuapp.com?font=Inter&weight=800&size=24&duration=2000&pause=1&color=FE428E&multiline=true&repeat=false&width=135&height=35&lines=🌐+Socials%3A)
 
-[![LinkedIn](https://img.shields.io/badge/Linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/knvmrt)
+<a href="https://knvmrt.vercel.app/"><img src="./image/knvmrt-portfolio.avif" alt="knvmrt" width="98" height="28" title="KNVMRT Portfolio"/></a>
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/knvmrt)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/knvmrt)
 [![Behance](https://img.shields.io/badge/Behance-%231769ff.svg?style=for-the-badge&logo=behance&logoColor=white)](https://behance.net/knvmrt)
 [![GITLAB](https://img.shields.io/badge/GitLab-%23E1442A.svg?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/knvmrt)
-<a href="https://knvmrt.vercel.app/"> <img src="./image/knvmrt-portfolio.avif" alt="knvmrt" width="98" height="28" title="KNVMRT Portfolio"/> </a>
 
 # ![💻 Software tech:](https://readme-typing-svg.herokuapp.com?font=Inter&weight=800&size=24&duration=2000&pause=1&color=FE428E&multiline=true&repeat=false&width=215&height=35&lines=💻+Software+Tech%3A)
 
@@ -65,6 +65,7 @@ _**I am a developer and technology enthusiast with a passion for software develo
 
 <img src="./image/nodejs.avif" alt="Node JS" width="40" height="40" title="Node.js"/> <img src="./image/cpp.avif" alt="Cpp" width="40" height="40" title="C++"/> 
 
+<!-- 
 # ![📊 GitHub Stats:](https://readme-typing-svg.herokuapp.com?font=Inter&weight=800&size=24&duration=2000&pause=1&color=FE428E&multiline=true&repeat=false&width=200&height=35&lines=📊+GitHub+Stats%3A)
 
 <div>
@@ -107,7 +108,7 @@ _**I am a developer and technology enthusiast with a passion for software develo
     </td>
   </tr>
 </table>
-<a href="https://kofe.al/@knvmrt"> <img src="./image/buymecoffee.avif" alt="buymeacoffee" width="auto" height="30" title="Buy me a coffee"/> </a>
+<a href="https://kofe.al/@knvmrt"> <img src="./image/buymecoffee.avif" alt="buymeacoffee" width="auto" height="30" title="Buy me a coffee"/> </a> -->
 
 ---
 
