@@ -1,6 +1,6 @@
 ![Banner](./image/knvmrt-banner.avif)
 
-<a href="https://github.com/knvmrt/my-developedia-azerbaijan"><img src="./image/mda.avif" alt="My Developedia Azerbaijan" title="My Developedia Azerbaijan"/></a>
+<a href="https://github.com/my-developedia-azerbaijan/my-developedia-azerbaijan"><img src="./image/mda.avif" alt="My Developedia Azerbaijan" title="My Developedia Azerbaijan"/></a>
 
 # ![😊About Me](https://readme-typing-svg.herokuapp.com?font=Inter&weight=800&size=24&duration=2000&pause=1&color=FE428E&multiline=true&repeat=false&width=161&height=35&lines=😊+About+Me%3A)
 
@@ -69,9 +69,11 @@ _**I am a developer and technology enthusiast with a passion for software develo
 # ![📊 GitHub Stats:](https://readme-typing-svg.herokuapp.com?font=Inter&weight=800&size=24&duration=2000&pause=1&color=FE428E&multiline=true&repeat=false&width=200&height=35&lines=📊+GitHub+Stats%3A)
 
 <div>
-<img width=480 align="top" src="https://github-readme-stats.vercel.app/api?username=knvmrt&show_icons=true&include_all_commits=true&count_private=false&title_color=FE428E&text_color=F8F8F8&icon_color=FE428E&bg_color=0E1117&hide_border=true&border_radius=8&rank_icon=github" alt="streak stats"/>
-<img width=340 align="top" src="https://github-readme-stats.vercel.app/api/top-langs/?username=knvmrt&hide_border=true&include_all_commits=true&count_private=false&langs_count=20&layout=compact&border_radius=8&title_color=FE428E&bg_color=0E1117&text_color=F8F8F8" alt="top langs" />
-<img width=480 src="https://github-readme-streak-stats.herokuapp.com/?user=knvmrt&stroke=F8F8F8&background=0E1117&ring=FE428E&fire=FFAE00&currStreakNum=FFFFFF&currStreakLabel=FFAE00&sideNums=FE428E&sideLabels=FE428E&dates=F8F8F8&hide_border=true&border_radius=8" alt="readme stats" />
+
+<img width=480 align="top" src="https://github-readme-stats.vercel.app/api?username=knvmrt&show_icons=true&title_color=FE428E&text_color=F8F8F8&icon_color=FE428E&bg_color=0E1117&hide_border=true&border_radius=8&rank_icon=github" alt="streak stats"/>      
+<img width=340 align="top" src="https://github-readme-stats.vercel.app/api/top-langs/?username=knvmrt&hide_border=true&include_all_commits=true&count_private=false&langs_count=20&layout=compact&border_radius=8&title_color=FE428E&bg_color=0E1117&text_color=F8F8F8" alt="top langs" />       
+<img width=480 src="https://github-readme-streak-stats.herokuapp.com/?user=knvmrt&stroke=F8F8F8&background=0E1117&ring=FE428E&fire=FFAE00&currStreakNum=FFFFFF&currStreakLabel=FFAE00&sideNums=FE428E&sideLabels=FE428E&dates=F8F8F8&hide_border=true&border_radius=8" alt="readme stats" />      
+
 </div>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=knvmrt&bg_color=0E1117&title_color=FE428E&line=FE428E&point=F8F8F8&area=true&area_color=B028C5&hide_title=false&custom_title=Murad%20Gahramanov's%20Activity%20Graph&hide_border=true&border_radius=8&color-text=ffffff&days=40&&grid=true" alt="knvmrt activity graph"/>
