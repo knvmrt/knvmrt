@@ -65,7 +65,7 @@ _**I am a developer and technology enthusiast with a passion for software develo
 
 <img src="./image/nodejs.avif" alt="Node JS" width="40" height="40" title="Node.js"/> <img src="./image/cpp.avif" alt="Cpp" width="40" height="40" title="C++"/> 
 
-<!-- 
+
 # ![📊 GitHub Stats:](https://readme-typing-svg.herokuapp.com?font=Inter&weight=800&size=24&duration=2000&pause=1&color=FE428E&multiline=true&repeat=false&width=200&height=35&lines=📊+GitHub+Stats%3A)
 
 <div>
@@ -76,7 +76,7 @@ _**I am a developer and technology enthusiast with a passion for software develo
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=knvmrt&bg_color=0E1117&title_color=FE428E&line=FE428E&point=F8F8F8&area=true&area_color=B028C5&hide_title=false&custom_title=Murad%20Gahramanov's%20Activity%20Graph&hide_border=true&border_radius=8&color-text=ffffff&days=40&&grid=true" alt="knvmrt activity graph"/>
 
-# ![📌 Pinned Projects:](https://readme-typing-svg.herokuapp.com?font=Inter&weight=800&size=24&duration=2000&pause=1&color=FE428E&multiline=true&repeat=false&width=230&height=35&lines=📌+Pinned+Projects%3A)
+<!-- # ![📌 Pinned Projects:](https://readme-typing-svg.herokuapp.com?font=Inter&weight=800&size=24&duration=2000&pause=1&color=FE428E&multiline=true&repeat=false&width=230&height=35&lines=📌+Pinned+Projects%3A)
 
 <table style="background:#0E1117; border-radius:8px; "> 
   <tr>
@@ -107,8 +107,8 @@ _**I am a developer and technology enthusiast with a passion for software develo
       <a href="https://github.com/knvmrt/snake-game-web" ><img src="https://github-readme-stats.vercel.app/api/pin/?username=knvmrt&repo=snake-game-web&title_color=FE428E&text_color=F8F8F8&icon_color=FFAE00&bg_color=0E1117&hide_border=true&locale=en&border_radius=8" alt="Repository 4"></a>
     </td>
   </tr>
-</table>
-<a href="https://kofe.al/@knvmrt"> <img src="./image/buymecoffee.avif" alt="buymeacoffee" width="auto" height="30" title="Buy me a coffee"/> </a> -->
+</table> -->
+<a href="https://kofe.al/@knvmrt"> <img src="./image/buymecoffee.avif" alt="buymeacoffee" width="auto" height="30" title="Buy me a coffee"/> </a> 
 
 ---
 
