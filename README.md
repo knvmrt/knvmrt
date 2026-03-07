@@ -34,12 +34,14 @@ _**I am a developer and technology enthusiast with a passion for software develo
 <img src="./image/typescript.avif" alt="TypeScript" width="40" height="40" title="TypeScript"/> 
 <img src="./image/react.avif" alt="React" width="40" height="40" title="React.js"/> 
 <img src="./image/next.avif" alt="Next" width="40" height="40" title="Next.js"/> 
+<img src="./image/electronjs.avif" alt="Electron" width="40" height="40" title="Electron.js"/> 
 <img src="./image/redux.avif" alt="Redux" width="40" height="40" title="Redux / Redux ToolKit"/> 
-<img src="./image/jquery.avif" alt="jQuery" width="40" height="40" title="jQuery"/> 
-<img src="./image/markdown.avif" alt="Markdown" width="40" height="40" title="Markdown"/>
+<img src="./image/zustand.avif" alt="Zustand" width="40" height="40" title="Zustand"/> 
 
-<img src="./image/csharp.avif" alt="CSharp" width="40" height="40" title="C#"/> <img src="./image/dotnet.avif" alt="DotNet" width="40" height="40" title=".NET"/>
+<img src="./image/csharp.avif" alt="CSharp" width="40" height="40" title="C#"/> <img src="./image/dotnet.avif" alt="DotNet" width="40" height="40" title=".NET/ASP.NET Core"/>
+<img src="./image/python.avif" alt="Python" width="40" height="40" title="Python (basic scripting)"/>
 <img src="./image/msql.avif" alt="MS-SQL" width="40" height="40" title="MS-SQL"/>
+<img src="./image/sqlite.avif" alt="SQLite" width="40" height="40" title="SQLite"/>
 <img src="./image/bashshell.avif" alt="BASH Shell Script" width="40" height="40" title="BASH Shell Script"/>
 
 <img src="./image/npm.avif" alt="NPM" width="40" height="40" title="NPM"/> <img src="./image/nuget.avif" alt="NuGet" width="40" height="40" title="NuGet"/>
@@ -48,7 +50,6 @@ _**I am a developer and technology enthusiast with a passion for software develo
 <img src="./image/gitlab.avif" alt="GitLab" width="40" height="40" title="GitLab"/>
 <img src="./image/docker.avif" alt="Docker" width="40" height="40" title="Docker"/>
 <img src="./image/postman.avif" alt="Postman" width="40" height="40" title="Postman"/>
-<img src="./image/shadcn.avif" alt="ShadcnUI" width="40" height="40" title="ShadcnUI"/>
 <img src="./image/supabase.avif" alt="Supabase" width="40" height="40" title="Supabase"/>
 <img src="./image/vite.avif" alt="Vite" width="40" height="40" title="Vite.js"/>
 <img src="./image/vercel.avif" alt="Vercel" width="40" height="40" title="Vercel"/>
@@ -57,6 +58,7 @@ _**I am a developer and technology enthusiast with a passion for software develo
 <img src="./image/visualstudio.avif" alt="VS" width="40" height="40" title="Visual Studio"/>
 <img src="./image/notepadpp.avif" alt="NotepadPP" width="40" height="40" title="Notepad++"/>
 <img src="./image/vimide.avif" alt="Vim IDE" width="40" height="40" title="Vim IDE"/>
+<img src="./image/markdown.avif" alt="Markdown" width="40" height="40" title="Markdown"/>
 
 <img src="./image/windowsos.avif" alt="Windows" width="40" height="40" title="Windows OS"/> <img src="./image/linuxos.avif" alt="Linux" width="40" height="40" title="Linux OS"/>
 <img src="./image/virtualboxvm.avif" alt="VirtualBoxVM" width="40" height="40" title="Oracle VM VirtualBox"/>
