@@ -65,7 +65,9 @@ _**I am a developer and technology enthusiast with a passion for software develo
 
 # ![🌱 Technologies I will learn:](https://readme-typing-svg.herokuapp.com?font=Inter&weight=800&size=24&duration=2000&pause=1&color=FE428E&multiline=true&repeat=false&width=330&height=35&lines=🌱+Technologies+I+will+learn%3A)
 
-<img src="./image/dart.avif" alt="Dart" width="40" height="40" title="Dart"/> <img src="./image/flutter.avif" alt="Flutter" width="40" height="40" title="Flutter"/> <img src="./image/cpp.avif" alt="Cpp" width="40" height="40" title="C++"/> 
+<img src="./image/dart.avif" alt="Dart" width="40" height="40" title="Dart"/> <img src="./image/flutter.avif" alt="Flutter" width="40" height="40" title="Flutter"/> <img src="./image/cpp.avif" alt="Cpp" width="40" height="40" title="C/C++"/> 
+<img src="./image/rust.avif" alt="Rust" width="40" height="40" title="Rust"/> 
+<img src="./image/astrojs.avif" alt="Astro" width="40" height="40" title="Astro.js"/> 
 
 
 # ![📊 GitHub Stats:](https://readme-typing-svg.herokuapp.com?font=Inter&weight=800&size=24&duration=2000&pause=1&color=FE428E&multiline=true&repeat=false&width=200&height=35&lines=📊+GitHub+Stats%3A)
