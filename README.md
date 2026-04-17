@@ -4,15 +4,9 @@
 
 # ![😊About Me](https://readme-typing-svg.herokuapp.com?font=Inter&weight=800&size=24&duration=2000&pause=1&color=FE428E&multiline=true&repeat=false&width=161&height=35&lines=😊+About+Me%3A)
 
-😊 _**Hello, I'm Murad. My first introduction to the software world started in 2017 by developing simple Discord bots. This process made me realize my interest in software. However, at that time, I had difficulty in progressing due to lack of technical knowledge and took a break for a while and turned to the world of design. I developed myself especially in the field of graphic design and revealed my creativity in projects as a professional graphic designer in the field of graphic design. In 2020, although I was working as a graphic designer, I tried to enter the software world, but this time I was insufficient in some subjects, I gave up again due to lack of information, and it was even more difficult because I was working in the design field at that time.**_ 
+### 😊 I am a software developer with a Full-Stack mindset, focusing on clean code, security, and user experience in my projects. With a background in graphic design and UI/UX, I pay close attention to visual consistency, usability, and details in the products I develop. I believe that software should not only function correctly but also provide users with a clear and meaningful experience. </br> I am aware of my limitations and continuously strive to improve myself, aiming to become a better and more refined professional every day.
 
-_**In 2023, my passion for software prevailed and I took a professional step and trained as a Full-Stack C# developer. Since then, I have been developing websites and web applications using modern technologies. Especially React and Next.js are among the technologies I use and enjoy the most in my projects.**_ 
-
-_**As a full-stack developer, I am constantly learning and improving myself. In addition, I have a great interest in cyber security and I aim to gain competence in this field.**_ 
-
-_**I am a developer and technology enthusiast with a passion for software development and cybersecurity, open to innovation, and love to learn.**_
-
-[![Codewars](https://www.codewars.com/users/knvmrt/badges/micro)](https://www.codewars.com/users/knvmrt)
+<!-- [![Codewars](https://www.codewars.com/users/knvmrt/badges/micro)](https://www.codewars.com/users/knvmrt) -->
 
 # ![🌐 Socials:](https://readme-typing-svg.herokuapp.com?font=Inter&weight=800&size=24&duration=2000&pause=1&color=FE428E&multiline=true&repeat=false&width=135&height=35&lines=🌐+Socials%3A)
 
@@ -26,16 +20,15 @@ _**I am a developer and technology enthusiast with a passion for software develo
 
 <img src="./image/html.avif" alt="HTML" width="40" height="40" title="HTML"/> <img src="./image/css.avif" alt="CSS" width="40" height="40" title="CSS"/> 
 <img src="./image/sass.avif" alt="SASS" width="40" height="40" title="SASS / SCSS"/> 
-<img src="./image/less.avif" alt="LESS" width="40" height="40" title="LESS"/> 
 <img src="./image/bootsratp.avif" alt="Bootstrap" width="40" height="40" title="Bootstrap"/> 
 <img src="./image/tailwindcss.avif" alt="Tailwindcss" width="40" height="40" title="Tailwindcss"/> 
-<img src="./image/materialui.avif" alt="Material UI" width="40" height="40" title="Material UI"/> 
 <img src="./image/javascript.avif" alt="JavaScript" width="40" height="40" title="JavaScript"/> 
 <img src="./image/typescript.avif" alt="TypeScript" width="40" height="40" title="TypeScript"/> 
 <img src="./image/react.avif" alt="React" width="40" height="40" title="React.js"/> 
 <img src="./image/next.avif" alt="Next" width="40" height="40" title="Next.js"/> 
-<img src="./image/electronjs.avif" alt="Electron" width="40" height="40" title="Electron.js"/> 
-<img src="./image/redux.avif" alt="Redux" width="40" height="40" title="Redux / Redux ToolKit"/> 
+<img src="./image/jquery.avif" alt="jQuery" width="40" height="40" title="jQuery"/>
+<img src="./image/alpinejs.avif" alt="Alpine" width="40" height="40" title="Alpine.js"/>
+<img src="./image/redux.avif" alt="Redux" width="40" height="40" title="Redux / Redux ToolKit"/>
 <img src="./image/zustand.avif" alt="Zustand" width="40" height="40" title="Zustand"/> 
 
 <img src="./image/csharp.avif" alt="CSharp" width="40" height="40" title="C#"/> <img src="./image/dotnet.avif" alt="DotNet" width="40" height="40" title=".NET/ASP.NET Core"/>
@@ -47,17 +40,14 @@ _**I am a developer and technology enthusiast with a passion for software develo
 <img src="./image/npm.avif" alt="NPM" width="40" height="40" title="NPM"/> <img src="./image/nuget.avif" alt="NuGet" width="40" height="40" title="NuGet"/>
 <img src="./image/git.avif" alt="Git" width="40" height="40" title="Git"/>
 <img src="./image/github.avif" alt="GitHub" width="40" height="40" title="GitHub"/>
-<img src="./image/gitlab.avif" alt="GitLab" width="40" height="40" title="GitLab"/>
 <img src="./image/docker.avif" alt="Docker" width="40" height="40" title="Docker"/>
 <img src="./image/postman.avif" alt="Postman" width="40" height="40" title="Postman"/>
 <img src="./image/supabase.avif" alt="Supabase" width="40" height="40" title="Supabase"/>
 <img src="./image/vite.avif" alt="Vite" width="40" height="40" title="Vite.js"/>
-<img src="./image/vercel.avif" alt="Vercel" width="40" height="40" title="Vercel"/>
 <img src="./image/figma.avif" alt="Figma" width="40" height="40" title="Figma"/>
 <img src="./image/vscode.avif" alt="VSCode" width="40" height="40" title="Visual Studio Code"/>
 <img src="./image/visualstudio.avif" alt="VS" width="40" height="40" title="Visual Studio"/>
 <img src="./image/notepadpp.avif" alt="NotepadPP" width="40" height="40" title="Notepad++"/>
-<img src="./image/vimide.avif" alt="Vim IDE" width="40" height="40" title="Vim IDE"/>
 <img src="./image/markdown.avif" alt="Markdown" width="40" height="40" title="Markdown"/>
 
 <img src="./image/windowsos.avif" alt="Windows" width="40" height="40" title="Windows OS"/> <img src="./image/linuxos.avif" alt="Linux" width="40" height="40" title="Linux OS"/>
@@ -65,8 +55,7 @@ _**I am a developer and technology enthusiast with a passion for software develo
 
 # ![🌱 Technologies I will learn:](https://readme-typing-svg.herokuapp.com?font=Inter&weight=800&size=24&duration=2000&pause=1&color=FE428E&multiline=true&repeat=false&width=330&height=35&lines=🌱+Technologies+I+will+learn%3A)
 
-<img src="./image/dart.avif" alt="Dart" width="40" height="40" title="Dart"/> <img src="./image/flutter.avif" alt="Flutter" width="40" height="40" title="Flutter"/> <img src="./image/cpp.avif" alt="Cpp" width="40" height="40" title="C/C++"/> 
-<img src="./image/rust.avif" alt="Rust" width="40" height="40" title="Rust"/> 
+<img src="./image/cpp.avif" alt="Cpp" width="40" height="40" title="C/C++"/> <img src="./image/rust.avif" alt="Rust" width="40" height="40" title="Rust"/> 
 <img src="./image/astrojs.avif" alt="Astro" width="40" height="40" title="Astro.js"/> 
 
 
