@@ -10,7 +10,6 @@
 
 # ![🌐 Socials:](https://readme-typing-svg.herokuapp.com?font=Inter&weight=800&size=24&duration=2000&pause=1&color=FE428E&multiline=true&repeat=false&width=135&height=35&lines=🌐+Socials%3A)
 
-<a href="https://knvmrt.vercel.app/"><img src="./image/knvmrt-portfolio.avif" alt="knvmrt" width="auto" height="28" title="KNVMRT Portfolio"/></a>
 <a href="https://knvmrt.vercel.app/"><img src="./image/knvmrt.avif" alt="knvmrt" width="auto" height="28" title="KNVMRT Portfolio"/></a>
 <a href="https://linkedin.com/in/knvmrt"><img src="./image/linkedin.avif" alt="knvmrt" width="auto" height="28" title="Linkedin"/></a>
 <a href="https://www.threads.com/@knvmrt"><img src="./image/threads.avif" alt="knvmrt" width="auto" height="28" title="Threads"/></a>
