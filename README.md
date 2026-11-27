@@ -10,11 +10,11 @@
 
 # ![🌐 Socials:](https://readme-typing-svg.herokuapp.com?font=Inter&weight=800&size=24&duration=2000&pause=1&color=FE428E&multiline=true&repeat=false&width=135&height=35&lines=🌐+Socials%3A)
 
-<a href="https://knvmrt.vercel.app/"><img src="./image/knvmrt-portfolio.avif" alt="knvmrt" width="98" height="28" title="KNVMRT Portfolio"/></a>
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/knvmrt)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/knvmrt)
-[![Behance](https://img.shields.io/badge/Behance-%231769ff.svg?style=for-the-badge&logo=behance&logoColor=white)](https://behance.net/knvmrt)
-[![GITLAB](https://img.shields.io/badge/GitLab-%23E1442A.svg?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/knvmrt)
+<a href="https://knvmrt.vercel.app/"><img src="./image/knvmrt-portfolio.avif" alt="knvmrt" width="auto" height="28" title="KNVMRT Portfolio"/></a>
+<a href="https://knvmrt.vercel.app/"><img src="./image/knvmrt.avif" alt="knvmrt" width="auto" height="28" title="KNVMRT Portfolio"/></a>
+<a href="https://linkedin.com/in/knvmrt"><img src="./image/linkedin.avif" alt="knvmrt" width="auto" height="28" title="Linkedin"/></a>
+<a href="https://www.threads.com/@knvmrt"><img src="./image/threads.avif" alt="knvmrt" width="auto" height="28" title="Threads"/></a>
+<a href="https://instagram.com/knvmrt"><img src="./image/instagram.avif" alt="knvmrt" width="auto" height="28" title="Instagram"/></a>
 
 # ![💻 Software tech:](https://readme-typing-svg.herokuapp.com?font=Inter&weight=800&size=24&duration=2000&pause=1&color=FE428E&multiline=true&repeat=false&width=215&height=35&lines=💻+Software+Tech%3A)
 
@@ -55,7 +55,7 @@
 
 # ![🌱 Technologies I will learn:](https://readme-typing-svg.herokuapp.com?font=Inter&weight=800&size=24&duration=2000&pause=1&color=FE428E&multiline=true&repeat=false&width=330&height=35&lines=🌱+Technologies+I+will+learn%3A)
 
-<img src="./image/cpp.avif" alt="Cpp" width="40" height="40" title="C/C++"/> <img src="./image/rust.avif" alt="Rust" width="40" height="40" title="Rust"/> 
+<img src="./image/rust.avif" alt="Rust" width="40" height="40" title="Rust"/> 
 <img src="./image/astrojs.avif" alt="Astro" width="40" height="40" title="Astro.js"/> 
 
 
